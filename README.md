@@ -12,9 +12,9 @@ Repo này chỉ chứa **bản cài đã biên dịch**. Mỗi phiên bản là 
 | Hệ điều hành | Tải bản mới nhất |
 |---|---|
 | macOS 12+ · Apple Silicon (M1 trở lên) | [`SpinxMedia-Studio_macos_arm64.dmg`](https://github.com/lvphuong/spinxmedia-releases/releases/latest/download/SpinxMedia-Studio_macos_arm64.dmg) |
-| Windows 10/11 · x64 | [`SpinxMedia-Studio_windows_x64-setup.exe`](https://github.com/lvphuong/spinxmedia-releases/releases/latest/download/SpinxMedia-Studio_windows_x64-setup.exe) |
+| Windows 10/11 · x64 | Sắp có: `SpinxMedia-Studio_windows_x64-setup.exe` |
 
-Tên file không đổi giữa các phiên bản, nên hai đường dẫn trên luôn trỏ tới bản mới nhất. Chưa có bản
+Tên file không đổi giữa các phiên bản, nên đường dẫn trên luôn trỏ tới bản mới nhất. Chưa có bản
 cho Mac chip Intel và Linux.
 
 ## Cài đặt
